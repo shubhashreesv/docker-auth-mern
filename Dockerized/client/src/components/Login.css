@@ -1,0 +1,16 @@
+.login-container{
+    width: 50%;
+    margin: 0 auto;
+}
+
+
+form input, form button, form label {
+    display: block;
+    margin-bottom: 15px;  /* Add space below each form element */
+  }
+  
+.responsive-icon {
+    max-width: 100%;
+    height: auto;
+}
+  
